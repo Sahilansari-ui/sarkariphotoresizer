@@ -167,6 +167,7 @@ def main():
 
     <footer>&copy; 2026 {BRAND_NAME} &bull; Client-Side Browser Tool (No File Upload / No Server Storage) &bull; Independent Utility - Not Affiliated with Any Goverment Body</footer>
   </div>
+  <script src="https://sahilansari-ui.github.io/share-widget.js" defer></script>
 </body>
 </html>
 """
